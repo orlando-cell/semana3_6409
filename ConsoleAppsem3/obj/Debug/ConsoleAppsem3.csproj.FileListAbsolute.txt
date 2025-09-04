@@ -1,0 +1,8 @@
+D:\6409\s3\ConsoleAppsem3\ConsoleAppsem3\bin\Debug\ConsoleAppsem3.exe.config
+D:\6409\s3\ConsoleAppsem3\ConsoleAppsem3\bin\Debug\ConsoleAppsem3.exe
+D:\6409\s3\ConsoleAppsem3\ConsoleAppsem3\bin\Debug\ConsoleAppsem3.pdb
+D:\6409\s3\ConsoleAppsem3\ConsoleAppsem3\obj\Debug\ConsoleAppsem3.csproj.AssemblyReference.cache
+D:\6409\s3\ConsoleAppsem3\ConsoleAppsem3\obj\Debug\ConsoleAppsem3.csproj.CoreCompileInputs.cache
+D:\6409\s3\ConsoleAppsem3\ConsoleAppsem3\obj\Debug\ConsoleAppsem3.exe
+D:\6409\s3\ConsoleAppsem3\ConsoleAppsem3\obj\Debug\ConsoleAppsem3.pdb
+D:\6409\s3\ConsoleAppsem3\ConsoleAppsem3\obj\Debug\ConsoleAppsem3.exe.config
